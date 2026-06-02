@@ -7,7 +7,7 @@ import HeroSplitVerticalMarquee from '@/components/sections/hero/HeroSplitVertic
 import PricingMediaCards from '@/components/sections/pricing/PricingMediaCards';
 import SocialProofMarquee from '@/components/sections/social-proof/SocialProofMarquee';
 import TestimonialOverlayCards from '@/components/sections/testimonial/TestimonialOverlayCards';
-import { Sparkles, Waves } from "lucide-react";
+import { Sparkles, Waves, ForkKnife } from "lucide-react";
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
 export default function HomePage() {
